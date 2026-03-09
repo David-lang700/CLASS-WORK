@@ -1,0 +1,66 @@
+.html {
+    border: solid black;
+    padding: 1rem;
+    margin: 2rem;
+    max-width: fit-content;
+    border-radius: 1rem;
+    height: 50vh;
+}
+.html h4 {
+    display: flex;
+    position: relative;
+    bottom: 5rem;
+    left: 3rem;
+}
+.css {
+    border: solid black;
+    padding: 1rem;
+    margin: 2rem;
+    max-width: fit-content;
+    border-radius: 1rem;
+    height: 50vh;
+}
+.css h4 {
+    display: flex;
+  position: relative;
+  bottom: 5rem;
+    left: 3rem;  
+}
+.js {
+   border: solid black;
+    padding: 1rem;
+    margin: 2rem;
+    height: 50vh;
+    max-width: fit-content;
+    border-radius: 1rem;
+
+} 
+.js h4 {
+    display: flex;
+    position: relative;
+    bottom: 5rem;
+    left: 3rem;   
+}
+div {
+    display: flex;
+    align-items: center;
+}
+
+.html img {
+    display: flex;
+    position: relative;
+    top: 4rem;
+    right: 1.5rem;
+}
+.css img {
+   display: flex;
+    position: relative;
+    top: 4rem;
+    right: 1rem;
+} 
+.js img {
+  display: flex;
+    position: relative;
+    top: 4rem;
+    right: 0.5rem;  
+}
